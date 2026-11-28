@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Testimonials_Stylesheet.css">
+    <link rel="stylesheet" href="Style_1.css">
+    <style>
+
+        /* Laptop */
+        @media (max-width: 1200px) {
+
+            .navbar .menu ul {
+                gap: 25px;
+            }
+
+            #Reviews {
+                width: 80%;
+                margin: 20px auto;
+            }
+
+            #Testimonials-Form {
+                width: 80%;
+                margin: auto;
+            }
+
+            #Feedback {
+                width: 100%;
+            }
+        }
+
+        /* Tablet */
+        @media (max-width: 992px) {
+
+            .navbar .menu ul {
+                gap: 15px;
+                flex-wrap: wrap;
+            }
+
+            #container-customer h1,
+            #Exp h1 {
+                font-size: 28px;
+            }
+
+            #Reviews {
+                width: 85%;
+            }
+
+            #Testimonials-Form {
+                width: 85%;
+            }
+
+            #Testimonials-Form input,
+            #Testimonials-Form select,
+            #Feedback {
+                width: 100%;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+
+            header .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .navbar .menu ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            .navbar a {
+                font-size: 13px;
+            }
+
+            #container-customer h1,
+            #Exp h1 {
+                font-size: 22px;
+                text-align: center;
+            }
+
+            #motto {
+                font-size: 14px;
+                text-align: center;
+            }
+
+            #Reviews {
+                width: 90%;
+                padding: 15px;
+                overflow-wrap: anywhere;
+            }
+
+            #container-customer-input {
+                width: 100%;
+                padding: 10px;
+            }
+
+            #Testimonials-Form {
+                width: 100%;
+            }
+
+            #Testimonials-Form input,
+            #Testimonials-Form select,
+            #Feedback {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            #submit {
+                width: 100%;
+            }
+        }
+
+    </style>
+
+</head>
+<header>
+    <nav class="navbar">
+        <div class="logo">Coffee.</div>
+        <div class="menu">
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Product.html">Product</a></li>
+                <li><a href="#">Testimonials</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+
+<body id="Testimonials-Body">
+    <div id="container-customer">
+        <h1>What Our Customers Say</h1>
+        <div id="motto">
+            Great coffee. Great moments. Happy customers.
+        </div>
+    </div>
+
+    <div Id="Reviews">
+        <h2 id="displayName">Customer Name</h2>
+        <p id="displayCoffee">Coffee Name</p>
+        <p id="displayRating">Rating</p>
+        <p id="displayFeedback">Customer Feedback</p>
+    </div>
+
+
+    <hr>
+    <div id="Exp">
+        <h1>Share Your Experience</h1>
+    </div>
+
+    <div id="container-customer-input">
+
+        <form Id="Testimonials-Form">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+            <br>
+            <label for="coffee">Select Coffee</label>
+            <select id="coffee" name="coffee">
+                <option value="Espresso">Espresso</option>
+                <option value="Cappuccino">Cappuccino</option>
+                <option value="Latte">Latte</option>
+                <option value="Cold-Coffee">Cold Coffee</option>
+                <option value="Mocha">Mocha</option>
+            </select>
+
+            <label for="rating">Your Rating</label>
+            <select id="rating" name="coffee">
+                <option value="5">★★★★★</option>
+                <option value="4">★★★★</option>
+                <option value="3">★★★</option>
+                <option value="2">★★</option>
+                <option value="1">★</option>
+            </select>
+
+            <label for="Feedback">Your FeedBack</label>
+            <textarea name="Feedback" id="Feedback" cols="200" rows="8" placeholder="Write about your Experience.."></textarea>
+
+            <button onclick="submitReview()" Id="submit" type="button">Submit Review</button>
+        </form>
+
+    </div>
+
+
+    <script src="Testimonial.js"></script>
+</body>
+</html>

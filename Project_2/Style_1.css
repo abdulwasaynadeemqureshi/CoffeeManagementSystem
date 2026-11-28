@@ -1,0 +1,180 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+#Body-Home{
+    height: 100vh;
+    background: url(coffee-hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+header{
+    position: static;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+}
+
+header .navbar{
+    display: flex;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.navbar .logo{
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+.navbar .logo:hover{
+    color: #ff7200;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+.navbar a:hover{
+    color:#ff7200;
+}
+
+.navbar .menu ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+.hero{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding:0 20px;
+}
+.hero .content{
+    color: white;
+    max-width: 1000px;
+    position: absolute;
+    left: 20%;
+}
+.hero .content h1{
+    font-size: 3rem;
+    max-width:500px;
+}
+.hero .content p{
+    font-weight: 300;
+    margin-top:15px;
+    max-width:500px;
+}
+
+.hero .order-btn{
+    margin-top: 20px;
+    padding: 2px;
+    border:1px solid black;
+    border-radius: 5px;
+}
+
+
+/* Bubble Animation */
+
+.navbar {
+    position: relative;
+}
+
+.bubbles {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.bubble {
+    margin-top:40px;
+    position: absolute;
+    top: 100px;
+    width: 30px;
+    height: 30px;
+    animation: rise 5s infinite;
+}
+
+.bubble::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+
+    background: radial-gradient(
+            circle at 30% 25%,
+            white 5%,
+            #e5d4c0 15%,
+            #b49b83 45%,
+            #80654f 80%
+    );
+
+    box-shadow: inset 0 0 8px #ffffff88,
+    0 5px 15px #0005;
+
+    animation: pop 5s infinite;
+    animation-delay: inherit;
+}
+
+.bubble span {
+    margin-top:20px;
+    position: absolute;
+    color: wheat;
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+    transform: translateX(-40%);
+    opacity: 0;
+    animation: showText 5s infinite;
+    animation-delay: inherit;
+}
+
+@keyframes rise {
+    0% {
+        transform: translateY(1000px) scale(0.5);
+    }
+
+    65%, 100% {
+        transform: translateY(-110px) scale(1.2);
+    }
+}
+
+@keyframes pop {
+    0% {
+        opacity: 0.5;
+    }
+
+    10%, 60% {
+        opacity: 1;
+    }
+
+    70%, 100% {
+        transform: scale(1.8);
+        opacity: 0;
+    }
+}
+
+@keyframes showText {
+    0%, 70% {
+        opacity: 0;
+    }
+
+    75%, 90% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Product_Stylesheet.css">
+    <link rel="stylesheet" href="Style_1.css">
+
+    <style>
+
+        /* Laptop */
+        @media (max-width: 1200px) {
+
+            .navbar .menu ul {
+                gap: 25px;
+            }
+
+            .img-container {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+            }
+
+            .Coffee {
+                width: 100%;
+            }
+
+            .Coffee-img img {
+                max-width: 100%;
+            }
+
+            .return-main {
+                grid-column: 1 / -1;
+            }
+        }
+
+        /* Tablet */
+        @media (max-width: 992px) {
+
+            .navbar .menu ul {
+                gap: 15px;
+                flex-wrap: wrap;
+            }
+
+            .img-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+
+            .Coffee-Detail h2 {
+                font-size: 22px;
+            }
+
+            .Coffee-Detail p {
+                font-size: 18px;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+
+            header .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .navbar .menu ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            .navbar a {
+                font-size: 13px;
+            }
+
+            .img-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 15px;
+            }
+
+            .Coffee {
+                width: 100%;
+            }
+
+            .Coffee-img img {
+                max-width: 100%;
+            }
+
+            .Coffee-Detail h2 {
+                font-size: 20px;
+            }
+
+            .Coffee-Detail p {
+                font-size: 16px;
+            }
+
+            .return-main {
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">Coffee.</div>
+        <div class="menu">
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Product.html">Product</a></li>
+                <li><a href="Testimonials.html">Testimonials</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+    <div class="img-container">
+
+        <div class="Coffee">
+            <div class="Coffee-img">
+                <img class="cap" src="Cappuccino.png" alt="Link Issue" >
+                <img class="cap-detail" src="Cappuccino_details.png" alt="Link Issue" >
+            </div>
+            <div class="Coffee-Detail">
+                <h2>Cappuccino</h2>
+                <p>$ 10</p>
+                <button  onclick="order('Cappuccino',10)">Order Now</button>
+            </div>
+        </div>
+
+        <div class="Coffee">
+            <div class="Coffee-img">
+                <img class="cold-coffee" src="ColdCoffee.png" alt="Link Issue" >
+                <img class="cold-coffee-detail" src="ColdCoffee_details.png" alt="Link Issue" >
+            </div>
+
+            <div class="Coffee-Detail">
+                <h2>Cold Coffee</h2>
+                <p>$ 20</p>
+                <button  onclick="order('Cold_Coffee',20)">Order Now</button>
+            </div>
+        </div>
+
+        <div class="Coffee">
+            <div class="Coffee-img">
+                <img class="latte" src="Latte.png" alt="Link Issue" >
+                <img class="latte-detail" src="Lattle_details.png" alt="Link Issue" >
+            </div>
+            <div class="Coffee-Detail">
+                <h2>Latte</h2>
+                <p>$ 15</p>
+                <button onclick="order('Latte',15)">Order Now</button>
+            </div>
+        </div>
+
+        <div class="return-main">
+                <a class="return" href="index.html">Return to Main Page</a>
+        </div>
+
+        <div class="Coffee">
+            <div class="Coffee-img">
+                <img class="mocha" src="Mocha.png" alt="Link Issue" >
+                <img class="mocha-detail" src="Mocha_detail.png" alt="Link Issue" >
+            </div>
+            <div class="Coffee-Detail">
+                <h2>Mocha</h2>
+                <p>$ 30</p>
+                <button  onclick="order('Mocha',30)">Order Now</button>
+            </div>
+        </div>
+
+
+        <div class="Coffee">
+            <div class="Coffee-img">
+                <img class="espresso" src="img.png" alt="Link Issue" >
+                <img class="espresso-detail" src="espresso_detail.png" alt="Link Issue" >
+            </div>
+            <div class="Coffee-Detail">
+                <h2>Espresso</h2>
+                <p>$ 10</p>
+                <button onclick="order('Espresso',10)">Order Now</button>
+            </div>
+        </div>
+
+    </div>
+    <div id="Order"></div>
+    <script>
+        function order(coffee_Name,price) {
+            if(coffee_Name === 'Espresso'){
+               document.getElementById("Order").innerHTML = "Coffee Name : "+coffee_Name+"Price: " + price;
+
+            }
+            else if(coffee_Name === 'Latte'){
+                document.getElementById("Order").innerHTML = "Coffee Name : "+coffee_Name+"Price: " + price;
+            }
+            else if(coffee_Name === 'Mocha'){
+                document.getElementById("Order").innerHTML = "Coffee Name : "+coffee_Name+"Price: " + price;
+            }
+            else if(coffee_Name === 'Cappuccino'){
+                document.getElementById("Order").innerHTML = "Coffee Name : "+coffee_Name+"Price: " + price;
+            }
+            else if(coffee_Name === 'Cold_Coffee'){
+                document.getElementById("Order").innerHTML = "Coffee Name : "+coffee_Name+"Price: " + price;
+            }
+
+        }
+    </script>
+</body>
+</html>

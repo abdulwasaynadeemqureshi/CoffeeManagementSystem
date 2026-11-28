@@ -1,0 +1,80 @@
+#Testimonials-Body{
+    background-color: #241711;
+}
+#container-customer h1{
+    color: #e4ac63;
+    text-align: center;
+}
+#container-customer #motto{
+    color: #856f52;
+    text-align: center;
+}
+#Exp{
+    color: #e4ac63;
+    text-align: center;
+}
+
+#container-customer-input{
+    border: 1px solid #3D2920;
+    border-radius: 5px;
+    padding: 10px;
+    background-color:  #3D2920;
+}
+#container-customer-input #Testimonials-Form label{
+
+    color: #E5BD8B;
+    font-family: "Times New Roman";
+    font-size: large;
+    font-weight: bold;
+}
+
+#container-customer-input #Testimonials-Form input{
+    color: #E5BD8B;
+    width: 100%;
+    height:30px;
+    border:1px solid #795438;
+    border-radius: 10px;
+    background-color: #3D2920;
+}
+
+#container-customer-input #Testimonials-Form select{
+    width: 100%;
+    height:30px;
+    border:1px solid #795438;
+    border-radius: 10px;
+    background-color: #3D2920;
+    color: #E5BD8B;
+
+}
+
+#container-customer-input #Testimonials-Form #Feedback{
+    width: 100%;
+    height:30px;
+    border:1px solid #795438;
+    border-radius: 10px;
+    background-color: #3D2920;
+    color: #E5BD8B;
+
+}
+
+#container-customer-input #Testimonials-Form #submit{
+    margin-top: 10px;
+    width: 100%;
+    height:30px;
+    border:1px solid #795438;
+    border-radius: 10px;
+    background-color: #3D2920;
+    color: antiquewhite;
+}
+
+#container-customer-input #Testimonials-Form #submit:hover{
+    background-color: #bc761c;
+}
+
+hr{
+    color: #3D2920;
+}
+
+#Testimonials-Form{
+    padding: 10px;
+}

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="Style_1.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Laptop */
+        @media (max-width: 1200px) {
+            .navbar .menu ul {
+                gap: 25px;
+            }
+
+            .hero .content {
+                left: 15%;
+            }
+
+            .hero .content h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Tablet */
+        @media (max-width: 992px) {
+            .navbar .menu ul {
+                gap: 15px;
+                flex-wrap: wrap;
+            }
+
+            .hero .content {
+                left: 10%;
+                right: 10%;
+            }
+
+            .hero .content h1 {
+                font-size: 2rem;
+            }
+
+            .bubble span {
+                font-size: 12px;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            header .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .navbar .menu ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            .navbar a {
+                font-size: 13px;
+            }
+
+            .hero .content {
+                left: 5%;
+                right: 5%;
+            }
+
+            .hero .content h1 {
+                font-size: 1.5rem;
+            }
+
+            .hero .content p {
+                font-size: 14px;
+            }
+
+            .bubble {
+                width: 15px;
+                height: 15px;
+            }
+
+            .bubble span {
+                font-size: 10px;
+            }
+        }
+
+    </style>
+</head>
+<body Id="Body-Home">
+    <header>
+<!--        For Making the bubbles -->
+        <div class="bubbles">
+
+            <div class="bubble" style="left:12%; animation-delay:0s">
+                <span>Best Coffee Shop</span>
+            </div>
+
+            <div class="bubble" style="left:28%; animation-delay:1s">
+                <span>Freshly Brewed</span>
+            </div>
+
+            <div class="bubble" style="left:45%; animation-delay:2s">
+                <span>Coffee Time</span>
+            </div>
+
+            <div class="bubble" style="left:65%; animation-delay:3s">
+                <span>Perfect Blend</span>
+            </div>
+
+            <div class="bubble" style="left:85%; animation-delay:4s">
+                <span>Enjoy Every Sip</span>
+            </div>
+
+        </div>
+
+
+        <nav class="navbar">
+            <div class="logo">Coffee.</div>
+            <div class="menu">
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Product.html">Product</a></li>
+                <li><a href="Testimonials.html">Testimonials</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="content">
+            <h1>Start Your Day with the Fresh Coffee</h1>
+            <p>
+                Coffee is popular is beloved beverage enjoyed
+                by people around the world. Awaken your sense with a streaming hot Coffee.
+            </p>
+            <button onclick="" class="order-btn">Order Now</button>
+        </div>
+    </section>
+
+
+</body>
+</html>

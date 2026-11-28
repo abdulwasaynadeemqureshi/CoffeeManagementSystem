@@ -1,0 +1,189 @@
+body{
+    background:url("img_1.png");
+}
+.img-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    list-style: none;
+
+
+
+}
+.img-container img{
+    padding-top:20px;
+    width: 300px;
+    height: 400px;
+    flex-wrap: wrap;
+
+    border-radius: 45%;
+    object-fit: cover;
+
+
+}
+
+img:hover {
+
+    transform: perspective(800px)
+    rotateY(10deg)
+    rotateX(5deg)
+    scale(1.1);
+
+    box-shadow: 0 25px 40px rgba(0,0,0,0.5);
+
+}
+/*Added Image Detail using another Image*/
+
+.Coffee{
+    position: relative;
+}
+.Coffee .cap-detail{
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    border-radius: 0;
+    object-fit: contain;
+}
+.Coffee :hover .cap-detail{
+    opacity: 1;
+    transition: 1s;
+}
+.Coffee :hover .cap{
+    opacity: 0;
+}
+/*Added Image Detail using another Image for Cold Coffee*/
+
+.Coffee .cold-coffee-detail{
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    border-radius: 0;
+    object-fit: contain;
+}
+.Coffee :hover .cold-coffee-detail{
+    opacity: 1;
+    transition: 1s;
+}
+.Coffee :hover .cold-coffee{
+    opacity: 0;
+}
+/*Added Image Detail using another Image for Latte*/
+.Coffee .latte-detail{
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    border-radius: 0;
+    object-fit: contain;
+}
+.Coffee :hover .latte-detail{
+    opacity: 1;
+    transition: 1s;
+}
+.Coffee :hover .latte{
+    opacity: 0;
+}
+
+/*Added Image Detail using another Image for Latte*/
+.Coffee .mocha-detail{
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    border-radius: 0;
+    object-fit: contain;
+}
+.Coffee :hover .mocha-detail{
+    opacity: 1;
+    transition: 1s;
+}
+.Coffee :hover .mocha{
+    opacity: 0;
+}
+
+/*Added Image Detail using another Image for Espresso*/
+.Coffee{
+    position: relative;
+}
+.Coffee .espresso-detail{
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    border-radius: 0;
+    object-fit: contain;
+}
+.Coffee :hover .espresso-detail{
+    opacity: 1;
+    transition: 1s;
+}
+.Coffee :hover .espresso{
+    opacity: 0;
+}
+
+
+
+
+
+
+
+.img-container .Coffee{
+    color: white;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gold;
+    border-radius: 10px;
+}
+
+.Coffee h2 {
+    margin-top: 10px;
+}
+
+.Coffee p {
+    font-size: 22px;
+    color: burlywood;
+    margin: 10px;
+}
+
+.Coffee button {
+    background-color: saddlebrown;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.Coffee button:hover {
+    background-color: chocolate;
+}
+
+.Coffee-Detail{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.return-main{
+    margin-top: 20px;
+    text-align: center;
+
+
+}
+.return-main a{
+    text-decoration: none;
+    color: white;
+    background-color: #a37d62;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+

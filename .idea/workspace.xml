@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="110c4ded-c404-4569-b584-7551687ded2a" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <executable />
+    </execution>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4876382466926525" />
+      <entry key="MS500" value="2.4983620131173465" />
+      <entry key="S2" value="2.8601245397822845" />
+      <entry key="S5" value="2.9427817986094915" />
+      <entry key="S10" value="2.971175143453757" />
+      <entry key="S30" value="2.9903433518055387" />
+      <entry key="S60" value="2.9951656043171866" />
+      <entry key="M2" value="2.997581302107205" />
+      <entry key="M5" value="3.0037379229379733" />
+      <entry key="M10" value="3.3950968902207883" />
+      <entry key="M15" value="5.162150311736332" />
+      <entry key="M30" value="20.526658791685538" />
+      <entry key="H1" value="81.48435836218975" />
+      <entry key="H2" value="237.85949416683982" />
+      <entry key="H4" value="493.89768196372904" />
+      <entry key="D1" value="1046.5371365944727" />
+      <entry key="W1" value="1207.3789723871748" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.4431731563091334E-212" />
+      <entry key="S10" value="1.5630653077556075E-106" />
+      <entry key="S30" value="5.386736203367235E-36" />
+      <entry key="S60" value="2.3209345519388006E-18" />
+      <entry key="M2" value="1.524061473942846E-9" />
+      <entry key="M5" value="3.214675656182924E-4" />
+      <entry key="M10" value="0.027032967524605555" />
+      <entry key="M15" value="0.14891382590551078" />
+      <entry key="M30" value="1.3243747086167714" />
+      <entry key="H1" value="6.9801679189508" />
+      <entry key="H2" value="23.02305945726509" />
+      <entry key="H4" value="49.478417032673775" />
+      <entry key="D1" value="105.16718748201836" />
+      <entry key="W1" value="121.08090760532527" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.372347160807327" />
+      <entry key="MS500" value="2.4295827911310695" />
+      <entry key="S2" value="2.838136864536871" />
+      <entry key="S5" value="2.933533327482632" />
+      <entry key="S10" value="2.9664724215138034" />
+      <entry key="S30" value="2.9887580578912845" />
+      <entry key="S60" value="2.9943707247551083" />
+      <entry key="M2" value="2.997183304247018" />
+      <entry key="M5" value="3.003887732421026" />
+      <entry key="M10" value="3.421522869605943" />
+      <entry key="M15" value="5.309104475902341" />
+      <entry key="M30" value="21.843453778701797" />
+      <entry key="H1" value="88.44771745153693" />
+      <entry key="H2" value="260.85719163855754" />
+      <entry key="H4" value="543.3492131863314" />
+      <entry key="D1" value="1151.6946150032863" />
+      <entry key="W1" value="1328.458273054002" />
+    </decayedShown>
+  </component>
+  <component name="PhpDebugGeneral" listening_started="true" />
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP" />
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="DEPENDENCY_CHECKER_PROBLEMS_TAB" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MjY8kBh32kGlJ6ZPkDfWMMhXFc" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JavaScript Debug.Home.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.Product.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Web_Final_Project&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Web_Final_Project\Project_2" />
+      <recent name="D:\Web_Final_Project" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PS-262.11879.104" />
+        <option value="bundled-php-predefined-a98d8de5180a-9522f28f0b20-com.jetbrains.php.sharedIndexes-PS-262.11879.104" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="110c4ded-c404-4569-b584-7551687ded2a" name="Changes" comment="" />
+      <created>1795865287254</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795865287254</updated>
+      <workItem from="1795865288296" duration="29234000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
